@@ -1,6 +1,13 @@
-Welcome to the wechaty_email wiki!
+Welcome to the Wechaty_Mail wiki!
 
 
 Thanks to:
 * Wechaty(https://github.com/Chatie/wechaty)
-* If you still can't receive notifications using 163 or other Netease emails, you may find solutions on https://sspai.com/post/38325
+* Imap(https://github.com/mscdex/node-imap)
+* Mailparser(https://github.com/nodemailer/mailparser)
+
+
+Notice:
+
+
+If you still can't receive notifications using 163 or other Netease emails, you may find solution on https://sspai.com/post/38325
